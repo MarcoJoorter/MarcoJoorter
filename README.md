@@ -6,7 +6,5 @@
 Repository of: **MarcoJoorter**
 
 #### About me
-- 🌱 I’m currently learning everything data analysis related.
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with finding a subject for my data analysis project 
+- 🌱 I’m currently learning everything data analysis related
 - 📫 How to reach me: marcojoorter@hotmail.com
