@@ -6,5 +6,6 @@
 Repository of: **MarcoJoorter**
 
 #### About me
-- 🌱 I’m currently learning everything data analysis related
-- 📫 How to reach me: marcojoorter@hotmail.com
+- learning everything data-related
+- Open to new projects
+- marcojoorter@hotmail.com
