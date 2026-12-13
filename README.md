@@ -8,4 +8,3 @@ Repository of: **MarcoJoorter**
 #### About me
 - learning everything data-related
 - Open to new projects
-- marcojoorter@hotmail.com
